@@ -1,1 +1,0 @@
- * [Home](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Home)
