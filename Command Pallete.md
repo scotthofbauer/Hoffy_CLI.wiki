@@ -23,9 +23,8 @@ Options:
     
     lvl new [OPTION]
 
-     -l
-     --list
-     --help
+     -l, --list
+     -h, --help
 
 Available supported Ecosytems:
 
