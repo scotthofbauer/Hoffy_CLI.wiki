@@ -1,5 +1,3 @@
-# **lvl new:**
-
 Objective: Generate a new project from available ecosystems from scratch.
 
 Usage:

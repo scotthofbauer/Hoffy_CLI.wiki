@@ -1,5 +1,3 @@
-# Command Palate
-
 _Note: you can view the command palate by running lvl -h_
 
 ### **lvl config:**

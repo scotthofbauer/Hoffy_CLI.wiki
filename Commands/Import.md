@@ -1,5 +1,3 @@
-# **lvl import:**
-
 Objective: Insert an existing resource from our supported ecosystem libraries.
 
 Usage:
