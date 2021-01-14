@@ -24,7 +24,8 @@ Short-hand example:
 
 Engage the Inquirer for step by step instructions:
 
-![Alt Text](../example-gifs/lvl_new_test2.gif)
+<img src="../example-gifs/lvl_new_test2.gif" />
+<!-- ![Alt Text](../example-gifs/lvl_new_test2.gif) -->
 
 <!-- ![](../example-gifs/lvl_new_test2.gif) -->
 
