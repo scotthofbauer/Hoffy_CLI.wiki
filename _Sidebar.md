@@ -4,3 +4,4 @@
     - [Generate](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Generate)
     - [Import](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Import)
     - [New](https://github.com/scotthofbauer/Hoffy_CLI/wiki/New)
+    - [Update](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Update)

@@ -16,6 +16,6 @@ Pulls in a pre-made component from our built in React component library. Note th
 
 lvl new: bootstraps a new project from scratch. Currently React is the only ecosystem that is fully supported, but using `react-ts` will give you a starter repo for react that follows current best practices.
 
-### **lvl update:**
+[**lvl update:**](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Update))
 
 This command is not part of the working palate exactly, but this will check if a new version of the lvl_cli is available. If it is, it will update your current instance.
