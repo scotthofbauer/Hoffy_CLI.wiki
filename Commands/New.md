@@ -24,9 +24,6 @@ Short-hand example:
 
 Engage the Inquirer for step by step instructions:
 
-<img src="https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl_new_test2.gif" />
-<!-- ![Alt Text](../example-gifs/lvl_new_test2.gif) -->
+<!-- <img src="https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl_new_test2.gif" /> -->
 
-<!-- ![](../example-gifs/lvl_new_test2.gif) -->
-
-<!-- ![](https://github.com/scotthofbauer/Hoffy_CLI/wiki/lvl_new_test2.gif) -->
+![New Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl_new_test2.gif)
