@@ -1,6 +1,6 @@
 _Note: you can view the command palate by running lvl -h_
 
-### **lvl config:**
+[**lvl config:**](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Generate)
 
 Configures an existing project to meet best standards. This includes things like eslint configurations and adding peripherals like prettier or stylelint for front end projects. Currently only React and NodeJS are supported.
 

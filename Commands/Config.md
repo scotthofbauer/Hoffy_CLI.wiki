@@ -1,0 +1,22 @@
+Objective: Configure an existing project with opinionated styling tools best practice files.
+
+Usage:
+
+    lvl config [ECOSYSTEM]
+
+Options:
+
+    -p, --path
+
+**Note:** By default this command will add configurations to current working directory. The --path option will instruct the CLI where the configuration files will be inserted.
+
+Avaliable Ecosystems:
+
+    typescript
+    javascript
+
+<br />
+
+Short-hand example:
+
+    lvl config typescript -p  ./examples/react-project
