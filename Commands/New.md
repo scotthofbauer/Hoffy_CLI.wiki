@@ -24,7 +24,7 @@ Short-hand example:
 
 Engage the Inquirer for step by step instructions:
 
-<img src="../example-gifs/lvl_new_test2.gif" />
+<img src="https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl_new_test2.gif" />
 <!-- ![Alt Text](../example-gifs/lvl_new_test2.gif) -->
 
 <!-- ![](../example-gifs/lvl_new_test2.gif) -->
