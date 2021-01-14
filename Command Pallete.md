@@ -4,7 +4,7 @@ _Note: you can view the command palate by running lvl -h_
 
 Configures an existing project to meet best standards. This includes things like eslint configurations and adding peripherals like prettier or stylelint for front end projects. Currently only React and NodeJS are supported.
 
-### **lvl generate:**
+[**lvl generate:**](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Generate)
 
 Creates a blank component. Currently only React is supported for this command. This command will create a component that has the bare minimum of what a component would need to compile. As an example: in React, you will always need to add `import * as React from 'react';` and stub out a function name. Additionally you'd definitely want a unit test file etc. This command will generate stubs for all of these files.
 

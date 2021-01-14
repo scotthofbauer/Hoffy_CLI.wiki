@@ -1,4 +1,4 @@
-Objective: Generate a new project from available ecosystems from scratch.
+Objective: Create a new project from available ecosystems from scratch.
 
 Usage:
 
@@ -23,7 +23,5 @@ Short-hand example:
     lvl new react-ts my-react-app
 
 Engage the Inquirer for step by step instructions:
-
-<!-- <img src="https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl_new_test2.gif" /> -->
 
 ![New Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl_new_test2.gif)

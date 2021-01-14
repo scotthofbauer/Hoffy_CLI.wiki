@@ -20,6 +20,6 @@ Short-hand example:
 
     lvl import component Button
 
-Engage teh Inquierer for stetp by step instruction:
+Engage the Inquierer for step by step instructions:
 
     [RECORD GIPHY FOR IMPORT]
