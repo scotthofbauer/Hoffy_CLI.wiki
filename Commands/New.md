@@ -1,4 +1,4 @@
-# **lvl new:** 
+# **lvl new:**
 
 Objective: Generate a new project from available ecosystems from scratch.
 
@@ -6,8 +6,8 @@ Usage:
 
     lvl new [ECOSYSTEM] [DIRECTORY]
 
-Options: 
-    
+Options:
+
     lvl new [OPTION]
 
      -l, --list
@@ -20,13 +20,10 @@ Available supported Ecosytems:
     react-ts
     spring-boot
 
-Short-hand example: 
+Short-hand example:
 
     lvl new react-ts my-react-app
-Engage the Inquirer for step by step instructions: 
 
-![](./example-gifs/lvl_new_test2.gif)
+Engage the Inquirer for step by step instructions:
 
-
-
-
+![](../example-gifs/lvl_new_test2.gif)
