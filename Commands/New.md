@@ -24,6 +24,4 @@ Short-hand example:
 
 Engage the Inquirer for step by step instructions:
 
-![New Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-new-final.gif)
-
-<!-- ![New Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl_new_test2.gif) -->
+![New Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-new-final-react.gif)
