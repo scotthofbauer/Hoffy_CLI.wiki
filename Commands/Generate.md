@@ -28,4 +28,4 @@ Short-hand examples:
 
 Engage the Inquierer for step by step instructions:
 
-    [RECORD GIPHY FOR GENERATE]
+    ![New Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-generate.gif)
