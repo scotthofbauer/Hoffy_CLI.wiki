@@ -22,4 +22,4 @@ Short-hand example:
 
 Engage the Inquierer for step by step instructions:
 
-    [RECORD GIPHY FOR IMPORT]
+![Import Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-import.gif)
