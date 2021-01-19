@@ -20,3 +20,7 @@ Avaliable Ecosystems:
 Short-hand example:
 
     lvl config typescript -p  ./examples/react-project
+
+Engage the Inquierer for step by step instructions:
+
+![Config Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-config.gif)
