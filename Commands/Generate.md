@@ -14,13 +14,6 @@
 
 <br />
 
-**Available supported Ecosystems:**
-
-- React
-- Express
-
-<br />
-
 **Avaliable Resoources based on Ecosystem**
 
 - **React**
