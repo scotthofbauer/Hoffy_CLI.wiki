@@ -1,4 +1,4 @@
-### Objective: Configure an existing project with opinionated styling tools best practice files.
+**Objective:** Configure an existing project with opinionated styling tools best practice files.
 
 <br />
 
