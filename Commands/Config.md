@@ -7,7 +7,7 @@
 <br />
 
 | **Options** | **Description**                                              |
-| :---------- | :----------------------------------------------------------- |
+| :---------: | :----------------------------------------------------------- |
 | -h, --help  | Displays a help message for this command.                    |
 | -p, --path  | Path to indicate the location to insert configuration files. |
 
@@ -17,10 +17,10 @@
 
 <br />
 
-**Avaliable Ecosystems:**
+**Available supported Ecosystems:**
 
-- typescript
-- javascript
+- Typescript
+- Javascript
 
 <br />
 

@@ -14,20 +14,26 @@
 
 **Available supported Ecosystems:**
 
-    react
-    express
+- React
+- Express
+
+<br />
 
 **Avaliable Resoources based on Ecosystem**
 
-    React
-        - Component
-        - Slice
-    Express
-        - Controller
+- **React**
+  - Component
+  - Slice
+- **Express**
+  - Controller
+
+<br />
 
 **Short-hand examples:**
 
     lvl generate react component example-component
+
+<br />
 
 **Engage the Inquierer for step by step instructions:**
 
