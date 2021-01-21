@@ -1,4 +1,4 @@
-## Objective:
+### Objective:
 
 Configure an existing project with opinionated styling tools best practice files.
 
@@ -16,7 +16,7 @@ Configure an existing project with opinionated styling tools best practice files
 
 <br />
 
-> **Note:** By default this command will add configurations to current working directory. The --path option will > > instruct the CLI where the configuration files will be inserted. Furthermore, an existing project must > exist for this command to be run.
+> **Note:** By default this command will add configurations to current working directory. The --path option will instruct the CLI where the configuration files will be inserted. Furthermore, an existing project must exist for this command to be run.
 
 <br />
 
