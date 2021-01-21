@@ -1,26 +1,38 @@
-Objective: Configure an existing project with opinionated styling tools best practice files.
+**Objective:** Configure an existing project with opinionated styling tools best practice files.
 
-Usage:
+<br />
+
+**Usage:**
 
     lvl config [ECOSYSTEM]
 
-Options:
+<br />
 
-    -p, --path
+| Option     | Description                                                 |
+| ---------- | ----------------------------------------------------------- |
+| -p, --path | path to indicate the location to insert configuration files |
+
+<br />
 
 **Note:** By default this command will add configurations to current working directory. The --path option will instruct the CLI where the configuration files will be inserted. Furthermore, an existing project must exist for this command to be run.
 
-Avaliable Ecosystems:
+<br />
+
+**Avaliable Ecosystems:**
 
     typescript
     javascript
 
 <br />
 
-Short-hand example:
+**Short-hand example:**
 
     lvl config typescript -p  ./examples/react-project
 
-Engage the Inquierer for step by step instructions:
+<br />
+
+**Engage the Inquierer for step by step instructions:**
+
+<br />
 
 ![Config Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-config.gif)
