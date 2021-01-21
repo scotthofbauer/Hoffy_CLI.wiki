@@ -6,12 +6,9 @@
 
     lvl import [RESOURCE LIBRARY] [RESOURCE]
 
-**Options:**
+<br />
 
-    -j, --javascript
-    -l, --list
-
-| **Options**      | **Description**                                                                |
+| **Option**       | **Description**                                                                |
 | :--------------- | :----------------------------------------------------------------------------- |
 | -h, --help       | Displays a help message for this command.                                      |
 | -l, --list       | Shows available ecosystems and associated resouces.                            |

@@ -1,27 +1,41 @@
-Objective: Create a new project from available ecosystems from scratch.
+**Objective:** Create a new project from available ecosystems from scratch.
 
-Usage:
+<br />
+
+**Usage:**
 
     lvl new [ECOSYSTEM] [DIRECTORY]
 
-Options:
+<br />
+
+**Options:**
 
     lvl new [OPTION]
 
-     -l, --list
-     -h, --help
+| Option     | Description                                         |
+| :--------- | :-------------------------------------------------- |
+| -h, --help | Displays a help message for this command.           |
+| -l, --list | Shows available ecosystems and associated resouces. |
 
-Available supported Ecosytems:
+<br />
 
-    react-native
-    react-natvie-web
-    react-ts
-    spring-boot
+**Available supported Ecosytems:**
 
-Short-hand example:
+- react-native
+- react-natvie-web
+- react-ts
+- spring-boot
+
+<br />
+
+**Short-hand example:**
 
     lvl new react-ts my-react-app
 
-Engage the Inquirer for step by step instructions:
+<br />
+
+**Engage the Inquirer for step by step instructions:**
 
 ![New Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-new-final-react.gif)
+
+_See code: [src/commands/new.ts](https://github.com/GetLevvel/lvl_cli/blob/development/packages/lvl_cli/src/commands/new.ts)_

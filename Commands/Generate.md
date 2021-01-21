@@ -1,10 +1,12 @@
 **Objective:** Construct a blank resource based on determined templates.
 
+<br />
+
 **Usage:**
 
     lvl generate [ECOSYSTEM] [TYPE] [NAME]
 
-| **Options**      | **Description**                                                                |
+| **Option**       | **Description**                                                                |
 | :--------------- | :----------------------------------------------------------------------------- |
 | -h, --help       | Displays a help message for this command.                                      |
 | -l, --list       | Shows available ecosystems and associated resouces.                            |
@@ -38,3 +40,5 @@
 **Engage the Inquierer for step by step instructions:**
 
 ![Generate Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-generate.gif)
+
+_See code: [src/commands/generate.ts](https://github.com/GetLevvel/lvl_cli/blob/development/packages/lvl_cli/src/commands/generate.ts)_

@@ -1,15 +1,17 @@
 **Objective:** Configure an existing project with opinionated styling tools best practice files.
 
+<br />
+
 **Usage:**
 
     lvl config [ECOSYSTEM]
 
 <br />
 
-| **Options** | **Description**                                              |
-| :---------: | :----------------------------------------------------------- |
-| -h, --help  | Displays a help message for this command.                    |
-| -p, --path  | Path to indicate the location to insert configuration files. |
+| **Option** | **Description**                                              |
+| :--------: | :----------------------------------------------------------- |
+| -h, --help | Displays a help message for this command.                    |
+| -p, --path | Path to indicate the location to insert configuration files. |
 
 <br />
 
@@ -33,3 +35,5 @@
 **Engage the Inquierer for step by step instructions:**
 
 ![Config Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-config.gif)
+
+_See code: [src/commands/config.ts](https://github.com/GetLevvel/lvl_cli/blob/development/packages/lvl_cli/src/commands/config.ts)_
