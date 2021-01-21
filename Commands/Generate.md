@@ -4,10 +4,13 @@
 
     lvl generate [ECOSYSTEM] [TYPE] [NAME]
 
-**Options:**
+| **Options**      | **Description**                                                                |
+| :--------------- | :----------------------------------------------------------------------------- |
+| -h, --help       | Displays a help message for this command.                                      |
+| -l, --list       | Shows available ecosystems and associated resouces.                            |
+| -j, --javascript | Creates resource in javascript, will create resource in typescript by default. |
 
-    -l, --list
-    -j, --javascript
+<br />
 
 **Available supported Ecosystems:**
 
