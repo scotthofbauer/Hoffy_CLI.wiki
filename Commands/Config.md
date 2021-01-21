@@ -1,7 +1,5 @@
 **Objective:** Configure an existing project with opinionated styling tools best practice files.
 
-<br />
-
 **Usage:**
 
     lvl config [ECOSYSTEM]
@@ -21,8 +19,8 @@
 
 **Avaliable Ecosystems:**
 
-    typescript
-    javascript
+- typescript
+- javascript
 
 <br />
 
