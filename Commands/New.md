@@ -12,10 +12,11 @@
 
     lvl new [OPTION]
 
-| Option     | Description                                         |
-| :--------- | :-------------------------------------------------- |
-| -h, --help | Displays a help message for this command.           |
-| -l, --list | Shows available ecosystems and associated resouces. |
+| Option       | Description                                           |
+| :----------- | :---------------------------------------------------- |
+| -h, --help   | Displays a help message for this command.             |
+| -l, --list   | Shows available ecosystems and associated resouces.   |
+| -b, --branch | Specify which branch of the CLI to import a resource. |
 
 <br />
 

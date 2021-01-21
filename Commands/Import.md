@@ -14,6 +14,7 @@
 | -l, --list       | Shows available ecosystems and associated resouces.                            |
 | -j, --javascript | Imports resource in javascript, will import resource in typescript by default. |
 | -a, --all        | Imports all currently available resources                                      |
+| -b, --branch     | Specify which branch of the CLI to import a resource.                          |
 
 <br />
 
