@@ -1,4 +1,6 @@
-**Objective:** Configure an existing project with opinionated styling tools best practice files.
+## Objective:
+
+Configure an existing project with opinionated styling tools best practice files.
 
 <br />
 
@@ -8,13 +10,13 @@
 
 <br />
 
-| Option     | Description                                                 |
-| ---------- | ----------------------------------------------------------- |
-| -p, --path | path to indicate the location to insert configuration files |
+| **Options** |                       **Description**                       |
+| :---------: | :---------------------------------------------------------: |
+| -p, --path  | path to indicate the location to insert configuration files |
 
 <br />
 
-**Note:** By default this command will add configurations to current working directory. The --path option will instruct the CLI where the configuration files will be inserted. Furthermore, an existing project must exist for this command to be run.
+> **Note:** By default this command will add configurations to current working directory. The --path option will > > instruct the CLI where the configuration files will be inserted. Furthermore, an existing project must > exist for this command to be run.
 
 <br />
 
@@ -32,7 +34,5 @@
 <br />
 
 **Engage the Inquierer for step by step instructions:**
-
-<br />
 
 ![Config Gif](https://github.com/scotthofbauer/Hoffy_CLI/wiki/example-gifs/lvl-config.gif)
