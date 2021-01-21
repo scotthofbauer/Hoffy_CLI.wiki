@@ -10,9 +10,10 @@ Configure an existing project with opinionated styling tools best practice files
 
 <br />
 
-| **Options** |                       **Description**                       |
-| :---------: | :---------------------------------------------------------: |
-| -p, --path  | path to indicate the location to insert configuration files |
+| **Options** | **Description**                                              |
+| :---------: | :----------------------------------------------------------- |
+| -h, --help  | Displays a help message for this command.                    |
+| -p, --path  | Path to indicate the location to insert configuration files. |
 
 <br />
 
