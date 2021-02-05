@@ -14,5 +14,8 @@ An ecosystem, in the parlance of the lvl_cli project just means a language, fram
 
 ### Opinionated structure
 
- <span style="color: red;">
-The lvl_cli project uses an opinionated structure, meaning that certain patterns and best practices are enforced.  There may be some situations where the opinion is split (such as within React, there are valid times to use server side rendering and client side rendering, so support may be given to both.  However, the lvl_cli project will not support every pattern, but instead it will support the patterns that the owner of each ecosystem feels is best for deployment to clients to solve their problems (the ecosystem lead will engage with the community so it is not his/her opinion alone).</span>
+The lvl_cli project uses an opinionated structure, meaning that certain patterns and best practices are enforced. There may be some situations where the opinion is split (such as within React, there are valid times to use server side rendering and client side rendering, so support may be given to both. However, the lvl_cli project will not support every pattern, but instead it will support the patterns that the owner of each ecosystem feels is best for deployment to clients to solve their problems (the ecosystem lead will engage with the community so it is not his/her opinion alone).
+
+<div class="text-purple">
+  This text is purple, <a href="#" class="text-inherit">including the link</a>
+</div>
