@@ -1,4 +1,4 @@
-**\_Note:** you can view the command palate by running lvl -h\_
+**\_Note:** you can view the command palate by running `lvl -h`
 
 [## lvl config:](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Config)
 
