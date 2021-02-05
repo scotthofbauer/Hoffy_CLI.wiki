@@ -11,7 +11,9 @@ Supported Ecosystems:
 
 Example use case:
 
-Say you are onboarding onto an existing project as the new tech lead. You see the code base is riddled with various code styles and maintains not uniform structure or syntax. By using `lvl config` this will allow you and team to establish a more clear and structured path of development going forward.
+> Say you are onboarding onto an existing project as the new tech lead. You see the code base is riddled with various code styles and maintains not uniform structure or syntax. By using `lvl config` this will allow you and team to establish a more clear and structured path of development going forward.
+
+<br />
 
 [**lvl generate:**](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Generate)
 
@@ -24,7 +26,9 @@ Supported Ecosystems:
 
 **Use Case:**
 
-Developers often find themselves having to do tedious and repetive work during development time, such a case for a React devloper having to create a new component to implement a new feature. `lvl generate` allows developers to spin up a new component in seconds, contributing to overall increased development velocity.
+> Developers often find themselves having to do tedious and repetive work during development time, such a case for a React devloper having to create a new component to implement a new feature. `lvl generate` allows developers to spin up a new component in seconds, contributing to overall increased development velocity.
+
+<br />
 
 [**lvl import:**](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Import)
 
@@ -36,7 +40,9 @@ Supported Ecosystems:
 
 **Use Case:**
 
-A web application requires a modal to display various information on the screen. Instead of dedicating a large amount of development time to build said modal, by using `lvl import` one can have a full functioning modal within seconds, available for any customization or styling that one see's fit.
+> A web application requires a modal to display various information on the screen. Instead of dedicating a large amount of development time to build said modal, by using `lvl import` one can have a full functioning modal within seconds, available for any customization or styling that one see's fit.
+
+<br />
 
 [**lvl new:**](https://github.com/scotthofbauer/Hoffy_CLI/wiki/New)
 
@@ -49,7 +55,7 @@ Supported Ecosystems:
 
 **Use Case:**
 
-The company has landed a new client that wants a brand new web application. For greenfield devlopment project as such, `lvl new` will help spin up a project from scratch with very little effort. Within each new project template contains best practice configurations from which can be customized to fit the user's needs.
+> The company has landed a new client that wants a brand new web application. For greenfield devlopment project as such, `lvl new` will help spin up a project from scratch with very little effort. Within each new project template contains best practice configurations from which can be customized to fit the user's needs.
 
 [**lvl update:**](https://github.com/scotthofbauer/Hoffy_CLI/wiki/Update)
 
